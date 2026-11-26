@@ -36,7 +36,8 @@ people. The guest list works even when RSVP is off.
 5. One guest: `add_guest`.
 6. Summarize: added, skipped as duplicates, failed, and who has no email (they
    cannot receive email invitations; the organizer can reach them with the
-   share message from the send-emails skill).
+   share message from the send-emails skill, and `set_rsvp_contact_fields`
+   can have their personal invitation ask for the email).
 
 ## Update and remove
 

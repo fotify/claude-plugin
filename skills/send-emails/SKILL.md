@@ -70,6 +70,9 @@ ready WhatsApp link for guests with a phone number. Filter by `status`, tags,
 or `onlyWithPhone`. Fotify sends nothing here; the organizer taps each link.
 `set_share_message` rewrites the text: keep the personal link placeholder
 from the tool description in it, and show the organizer the new text first.
+To collect the emails these guests are missing (so their RSVP confirmation
+reaches them), `set_rsvp_contact_fields` makes their personal invitation ask
+for one, as optional or required; the phone number works the same way.
 
 ## Delivery report
 

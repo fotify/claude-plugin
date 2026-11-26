@@ -55,7 +55,11 @@ count, and whether guests should RSVP. Do not guess a date or timezone.
    places from the waitlist automatically (`waitlistAutoPromote`) emails
    each guest let in, starting with places already free, so switch it on
    only after the organizer agreed to those emails,
-   `set_rsvp_comments` for the free-text box, `set_guest_names_enabled` to
+   `set_rsvp_comments` for the free-text box,
+   `set_rsvp_contact_fields` to have each guest's personal invitation ask
+   for the email and/or phone the guest list lacks (hidden by default,
+   optional or required; the registration form keeps its own settings in
+   `set_registration_form`), `set_guest_names_enabled` to
    name each companion, `get_rsvp_notifications` / `set_rsvp_notifications`
    for who is emailed every answer.
 3. Questions: `get_custom_fields` first, because `set_custom_fields` replaces
@@ -86,6 +90,13 @@ count, and whether guests should RSVP. Do not guess a date or timezone.
   `set_gift_settings`), song requests (`set_playlist_settings`) and custom
   sections (`get_custom_sections`, `set_custom_section`). Read before
   writing; lists inside a section replace on write.
+- Polls (guests vote on options with a label, a photo or both, from their
+  personal invitation): `get_polls` first. `set_poll_settings` with `enabled`
+  shows the section; a poll alone doesn't. `create_poll` adds one (2 to 12
+  options, photos from the Asset Library, `maxChoices` for "pick up to N",
+  `resultsVisibility`). `update_poll` edits one: `options` is the complete
+  list, so keep each option's `id` to keep its votes; `closed` stops or
+  reopens voting. `delete_poll` removes the poll and its votes (ask first).
 - Layout: `update_section_order`, and `set_section_visibility` to hide or
   show a section without losing its content.
 - Save-the-date page: `get_save_the_date` / `set_save_the_date`.

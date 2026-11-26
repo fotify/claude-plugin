@@ -37,7 +37,9 @@ Resolve the `eventId` with `list_events` and, for check-in, the
    one named person in the party (without it the whole party is marked).
    `checkedIn: false` undoes it. The party must have accepted.
 3. `get_attendance_overview` answers "how many have arrived": checked-in
-   parties and people versus expected, plus the latest arrivals.
+   parties and people versus expected, plus the latest arrivals. When the
+   event uses tables, its `byTable` part answers "how full is table 5?":
+   arrivals versus expected per table, plus everyone not seated at one.
 
 ## Slideshow on the venue screen
 
