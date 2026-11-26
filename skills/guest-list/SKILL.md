@@ -102,6 +102,14 @@ people. The guest list works even when RSVP is off.
   than the parties being approved.
 - The settings themselves are `set_rsvp_admission` (plan-event skill).
 
+## Messages on the Who's coming wall
+
+- `get_guest_wall` lists what guests wrote, newest first; filter with
+  `status` (`pending` waits for approval, `hidden` was taken down) and page
+  with `nextCursor`.
+- `moderate_wall_post` with `approve`, `hide` or `show`. `delete` removes a
+  message for good: prefer `hide`, and ask before deleting.
+
 ## Do not
 
 - Do not email guests from here. Sending is the send-emails skill and always

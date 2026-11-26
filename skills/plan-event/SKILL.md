@@ -97,6 +97,14 @@ count, and whether guests should RSVP. Do not guess a date or timezone.
   `resultsVisibility`). `update_poll` edits one: `options` is the complete
   list, so keep each option's `id` to keep its votes; `closed` stops or
   reopens voting. `delete_poll` removes the poll and its votes (ask first).
+- Who's coming (the guests who said yes, and a wall where guests leave
+  messages for everyone, on their personal invitation): `get_guest_wall`
+  reads the settings and the wall. `set_whos_coming_settings` merges keys:
+  `enabled` shows the section, `showGuestList`, `nameFormat` (first_initial
+  for "Ana R.", the default; first_name; full_name), `showPartySize`,
+  `wallEnabled`, `wallModeration` (live, or approve_first to hold messages
+  for approval). Each guest can hide their own name; only guests who said
+  yes are listed.
 - Layout: `update_section_order`, and `set_section_visibility` to hide or
   show a section without losing its content.
 - Save-the-date page: `get_save_the_date` / `set_save_the_date`.
