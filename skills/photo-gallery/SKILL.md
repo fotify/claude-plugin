@@ -44,6 +44,9 @@ in the event-day skill.
   `confirm: true` only after the organizer explicitly agreed to delete that
   item. Never bulk delete on a vague instruction; name what would go first.
 - `reorder_photo` changes the custom order.
+- `arrange_album` shuffles one album's custom order, or puts it in upload
+  order (oldest first), in one step. It replaces the organizer's manual
+  order, so confirm before calling it.
 
 ## Albums
 
