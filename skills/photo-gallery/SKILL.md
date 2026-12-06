@@ -44,9 +44,15 @@ in the event-day skill.
   `confirm: true` only after the organizer explicitly agreed to delete that
   item. Never bulk delete on a vague instruction; name what would go first.
 - `reorder_photo` changes the custom order.
+- `move_photos` sends one or more items to the top or bottom of the custom
+  order (of one album with `albumId`, or of the whole event), keeping their
+  relative order. Use it for "put these first" instead of chaining
+  `reorder_photo` calls.
 - `arrange_album` shuffles one album's custom order, or puts it in upload
-  order (oldest first), in one step. It replaces the organizer's manual
-  order, so confirm before calling it.
+  order (`uploaded`) or in the order the photos were taken (`taken`), oldest
+  first, in one step. With `taken`, photos without a date taken (screenshots,
+  edited or messaging-app photos, videos) go by their upload time. It
+  replaces the organizer's manual order, so confirm before calling it.
 
 ## Albums
 
@@ -76,6 +82,10 @@ one. Paid plans only; if the plan does not include it, say so.
   templates and current customization. Then `update_upload_page` with only
   the keys to change. Switching template drops manual color, font and layout
   tweaks, so warn the organizer if they tuned it by hand.
+- Per-guest limit: `update_upload_page` with `uploadLimitPerGuest` (1-500,
+  null to remove) caps the photos and videos each guest may upload. It is
+  counted per browser, so tell the organizer it is a nudge a guest can get
+  around (another browser, a private window), not a guarantee.
 - Upload form: `set_upload_page_form` sets the name and message inputs and
   up to 10 custom questions. It takes the complete list: resend every
   existing question with its id plus your change. A dropped question deletes

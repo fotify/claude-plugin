@@ -67,7 +67,10 @@ count, and whether guests should RSVP. Do not guess a date or timezone.
    tool description lists the field types and options.
 4. Wording: `get_invitation` returns the current texts. Rewrite the welcome
    message with `set_invitation_message` (send the complete message and copy
-   unchanged parts exactly), RSVP labels with `set_rsvp_texts`, date/time
+   unchanged parts exactly). To word it differently for one group of guests
+   (family, coworkers), tag them (`list_guest_tags`, `tag_guests_bulk`) and
+   pass that `tagId`; a guest in several groups reads the first in
+   `set_group_message_order`. RSVP labels with `set_rsvp_texts`, date/time
    format, a fixed guest language and how much the page moves (`motionLevel`)
    with `set_display_preferences`.
 
@@ -108,6 +111,10 @@ count, and whether guests should RSVP. Do not guess a date or timezone.
 - Layout: `update_section_order`, and `set_section_visibility` to hide or
   show a section without losing its content.
 - Save-the-date page: `get_save_the_date` / `set_save_the_date`.
+- Public invitation link (one read-only link to the whole invitation, no RSVP
+  form and nothing personal, for a group chat, a website or a printed QR):
+  `get_public_invitation` / `set_public_invitation`. Guests who must answer
+  still need a registration link or their personal link.
 
 ## Step 5: Multi-part programs and VIP perks
 
