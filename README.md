@@ -17,8 +17,8 @@ Fotify account so you can run your event from a conversation.
   before anything goes live.
 - Customize, test and schedule invitation emails. Every send shows who will
   receive it and waits for your confirmation.
-- Moderate, organize and export the photos guests upload, and run the photo
-  slideshow.
+- Moderate, organize and export the photos guests upload, and run the live
+  photo wall.
 - Keep the budget, vendors, checklist and decisions up to date.
 - Check guests in at the door and see who has arrived.
 

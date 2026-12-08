@@ -57,7 +57,7 @@ apply.
 | customize, test, send or schedule emails; WhatsApp share messages | send-emails |
 | photos and videos, moderation, albums, upload page, social feed, games | photo-gallery |
 | budget, vendors, checklist, decisions | planning-hub |
-| start the event, check guests in, run the slideshow on the day | event-day |
+| start the event, check guests in, run the live photo wall on the day | event-day |
 | "how is my event going", counts and stats | event-report |
 
 ## 4. Rules that apply everywhere

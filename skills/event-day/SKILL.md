@@ -2,11 +2,11 @@
 name: event-day
 description: >-
   Run a Fotify event on the day: start, pause or resume guest photo uploads,
-  check guests in at the door and see who has arrived, and drive the live
-  photo slideshow on the venue screen (pause, skip, pin a photo, flash an
+  check guests in at the door and see who has arrived, and drive the
+  live photo wall on the venue screen (pause, skip, pin a photo, flash an
   announcement). Use when the user says their Fotify event is starting, asks
   to open or pause uploads, check someone in, how many guests have arrived,
-  or to control the slideshow or show a message on the screen.
+  or to control the live photo wall or show a message on the screen.
 ---
 
 # Run the event day on Fotify
@@ -41,9 +41,9 @@ Resolve the `eventId` with `list_events` and, for check-in, the
    event uses tables, its `byTable` part answers "how full is table 5?":
    arrivals versus expected per table, plus everyone not seated at one.
 
-## Slideshow on the venue screen
+## Live photo wall on the venue screen
 
-- `get_carousel_settings` / `update_carousel_settings` for how the slideshow
+- `get_carousel_settings` / `update_carousel_settings` for how the photo wall
   looks and behaves.
 - `carousel_remote` sends a live command: pause, resume, skip, show the
   upload QR code, pin one photo, flash an announcement for a few seconds, or

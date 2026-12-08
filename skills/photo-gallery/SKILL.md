@@ -65,6 +65,12 @@ in the event-day skill.
 - `set_album_sharing` turns an album's public link on (hand it over) or off.
   Turning it off kills every copy of the link already shared, and turning it
   back on creates a different link, so confirm before switching it off.
+- `set_default_upload_album` chooses the album guest uploads go to when their
+  link names no album: the event's QR code, the custom domain, the photo
+  wall's QR code and the public album's upload button all follow it. Use it
+  when the organizer wants "today's photos in Day 2" without reprinting the
+  QR code; `albumId` null goes back to the main album. A QR code made for one
+  album still uploads there. `get_upload_page` reports the current choice.
 
 ## Export
 
@@ -90,6 +96,13 @@ one. Paid plans only; if the plan does not include it, say so.
   up to 10 custom questions. It takes the complete list: resend every
   existing question with its id plus your change. A dropped question deletes
   the answers guests already gave.
+- Album from an answer: a checkbox or choice question can send the uploads
+  of guests whose answer matches to one album (`routeToAlbumId` from
+  `list_event_albums`, plus `routeWhenValue` for a choice). For a consent
+  question ("keep my photos out of the public album") pick a private album:
+  those guests' photos, videos and messages stay out of the public album,
+  the live photo wall and downloads. When guests have already answered, also
+  send `applyToEarlierUploads: true` so their earlier uploads move too.
 
 ## Social Media Mode and games
 
