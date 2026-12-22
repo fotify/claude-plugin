@@ -25,6 +25,10 @@ Resolve the `eventId` with `list_events` and, for check-in, the
 - This does not touch the invitation or RSVPs; those pause with
   `set_invitation_status`.
 - Finishing the event is done in the dashboard, not here.
+- A finished event the organizer ended early can be reopened while
+  `get_event`'s `lifecycle.reopenableUntil` is set: `set_event_status` with
+  "live" puts it back to live until that time, its original upload window,
+  and adds no days. Once `reopenableUntil` is null it can't be reopened.
 
 ## Check guests in at the door
 

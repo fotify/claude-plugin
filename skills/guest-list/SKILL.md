@@ -48,7 +48,8 @@ people. The guest list works even when RSVP is off.
   first.
 - Declining a guest, moving a confirmed guest back to awaiting approval,
   the waitlist or "not answered", or removing them cancels their sub-event
-  bookings. Say so when you confirm the change, and afterwards name the
+  bookings (answers to a sub-event with `standaloneRsvp` on stay, unless the
+  guest is removed or their request is declined). Say so when you confirm the change, and afterwards name the
   sub-events listed in `releasedSubEventPlaces`.
 
 ## Segment with tags

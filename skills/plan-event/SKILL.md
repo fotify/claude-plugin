@@ -124,7 +124,10 @@ subscription; if the tool says the plan does not include it, explain that.
 - Sub-events (rehearsal dinner, brunch): `create_sub_event` with `name`,
   ISO `startsAt` / `endsAt`, `timezone`, capacity and who may see it
   (everyone, guests with certain tags, or guests you add with
-  `set_sub_event_guest_access`). `update_sub_event` edits it and
+  `set_sub_event_guest_access`). For people invited to the sub-event but not
+  to the main event, set `standaloneRsvp`: they answer from the sub-event's
+  own link (`list_guests` with `subEventId` gives each guest's), which shows
+  nothing of the main event. `update_sub_event` edits it and
   `list_sub_event_responses` shows answers. `delete_sub_event` removes it
   with every answer; pass `confirm: true` only after explicit agreement.
 - Special treatments (hotel deals, transport, discount codes):
